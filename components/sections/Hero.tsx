@@ -48,7 +48,7 @@ export default function Hero() {
           {t("Jadwalkan Demo")} <Icon name="arrow-right" className="w-5 h-5 lg:w-[1.4vw] lg:h-[1.4vw]" />
         </a>{" "}
         <div className="mt-8 lg:mt-[2.05vw] flex flex-wrap gap-3 lg:gap-[1vw]">
-          <div className="rounded-xl lg:rounded-[0.7vw] bg-[#173B2B]/90 text-white pl-2 pr-4 py-2 lg:py-0 lg:h-[3.3vw] lg:pl-[0.6vw] lg:pr-[1.1vw] flex gap-3 lg:gap-[0.75vw] items-center shadow-md">
+          <div className="rounded-xl lg:rounded-[0.7vw] bg-[#16a34a] text-white pl-2 pr-4 py-2 lg:py-0 lg:h-[3.3vw] lg:pl-[0.6vw] lg:pr-[1.1vw] flex gap-3 lg:gap-[0.75vw] items-center shadow-md">
             <span
               aria-hidden="true"
               className="block w-8 h-8 lg:w-[2.2vw] lg:h-[2.2vw] rounded-full shrink-0"
@@ -63,7 +63,7 @@ export default function Hero() {
               <span className="block text-xs lg:text-[0.72vw] text-white/90">{t("Terintegrasi Penuh")}</span>
             </div>
           </div>
-          <div className="rounded-xl lg:rounded-[0.7vw] bg-[#173B2B]/90 text-white pl-2 pr-4 py-2 lg:py-0 lg:h-[3.3vw] lg:pl-[0.6vw] lg:pr-[1.1vw] flex gap-3 lg:gap-[0.75vw] items-center shadow-md">
+          <div className="rounded-xl lg:rounded-[0.7vw] bg-[#0e8a1e] text-white pl-2 pr-4 py-2 lg:py-0 lg:h-[3.3vw] lg:pl-[0.6vw] lg:pr-[1.1vw] flex gap-3 lg:gap-[0.75vw] items-center shadow-md">
             <span
               aria-hidden="true"
               className="block w-8 h-8 lg:w-[2.2vw] lg:h-[2.2vw] rounded-full shrink-0"
@@ -78,7 +78,7 @@ export default function Hero() {
               <span className="block text-xs lg:text-[0.72vw] text-white/90">{t("Terhubung ke Kemenkes RI")}</span>
             </div>
           </div>
-          <div className="rounded-xl lg:rounded-[0.7vw] bg-[#173B2B]/90 text-white pl-2 pr-4 py-2 lg:py-0 lg:h-[3.3vw] lg:pl-[0.6vw] lg:pr-[1.1vw] flex gap-3 lg:gap-[0.75vw] items-center shadow-md">
+          <div className="rounded-xl lg:rounded-[0.7vw] bg-[#0e8a1e] text-white pl-2 pr-4 py-2 lg:py-0 lg:h-[3.3vw] lg:pl-[0.6vw] lg:pr-[1.1vw] flex gap-3 lg:gap-[0.75vw] items-center shadow-md">
             <span
               aria-hidden="true"
               className="block w-8 h-8 lg:w-[2.2vw] lg:h-[2.2vw] rounded-full shrink-0"
@@ -93,7 +93,7 @@ export default function Hero() {
               <span className="block text-xs lg:text-[0.72vw] text-white/90">{t("Terdaftar Resmi")}</span>
             </div>
           </div>
-          <div className="rounded-xl lg:rounded-[0.7vw] bg-[#173B2B]/90 text-white pl-2 pr-4 py-2 lg:py-0 lg:h-[3.3vw] lg:pl-[0.6vw] lg:pr-[1.1vw] flex gap-3 lg:gap-[0.75vw] items-center shadow-md">
+          <div className="rounded-xl lg:rounded-[0.7vw] bg-[#0e8a1e] text-white pl-2 pr-4 py-2 lg:py-0 lg:h-[3.3vw] lg:pl-[0.6vw] lg:pr-[1.1vw] flex gap-3 lg:gap-[0.75vw] items-center shadow-md">
             <span
               aria-hidden="true"
               className="block w-8 h-8 lg:w-[2.2vw] lg:h-[2.2vw] rounded-full shrink-0"

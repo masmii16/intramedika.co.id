@@ -40,12 +40,6 @@ export default function InteraksiDigital() {
               >
                 {t("Jadwalkan Demo →")}
               </a>
-              <a
-                href="#"
-                className="inline-flex items-center px-10 py-4 rounded-full font-bold text-g9 border-2 border-g9 hover:bg-mint transition"
-              >
-                {t("Lihat Cara Kerja")}
-              </a>
             </div>
           </div>
           <div className="relative lg:pt-[69px]">

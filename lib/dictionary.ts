@@ -375,7 +375,6 @@ export const EN: Record<string, string> = {
   "Masa Depan Layanan Kesehatan.": "the Future of Healthcare.",
   "Dari telehealth dan portal pasien hingga pengingat personal dan pemantauan setelah pasien pulang — Intramedika menghubungkan pasien dan tenaga kesehatan di setiap titik, kapan pun dan di mana pun.":
     "From telehealth and patient portals to personalized reminders and post-discharge monitoring — Intramedika connects patients and healthcare workers at every touchpoint, anytime and anywhere.",
-  "Lihat Cara Kerja": "See How It Works",
   "Pengalaman Pasien Omnichannel": "Omnichannel Patient Experience",
   "Satu pengalaman pasien yang konsisten — dari aplikasi mobile, portal web, hingga kios di faskes.":
     "One consistent patient experience — from mobile apps and web portals to kiosks at healthcare facilities.",
@@ -701,7 +700,6 @@ export const EN: Record<string, string> = {
   "Ilustrasi Pemetaan Komorbiditas": "Comorbidity mapping illustration",
   "Ilustrasi Stratifikasi Risiko": "Risk stratification illustration",
   "Ilustrasi Tren Populasi": "Population trends illustration",
-  "PROFIL PERUSAHAAN": "COMPANY PROFILE",
   "Pemimpin berpengalaman yang mendorong transformasi digital kesehatan Indonesia.":
     "Experienced leaders driving Indonesia's digital health transformation.",
   "Para spesialis kesehatan kami yang mendukung transformasi layanan kesehatan digital Indonesia.":

@@ -126,10 +126,10 @@ export default function Navbar() {
           {/* eslint-disable-next-line @next/next/no-img-element -- logo statis, static export tanpa optimasi gambar */}
           <img
             src="/assets/logo-intramedika.png"
-            alt="INTRAMEDIKA"
-            width={967}
-            height={160}
-            className="block h-6 lg:h-[1.45vw] w-auto"
+            alt="Intramedika"
+            width={150}
+            height={50}
+            className="w-[150px] h-auto lg:w-[11vw] object-contain"
           />
         </Link>
 

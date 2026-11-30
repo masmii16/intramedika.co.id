@@ -97,9 +97,6 @@ export default function Team({ team }: { team: TeamKey }) {
     <div className="pt-28 lg:pt-[8.5vw] pb-20 bg-gradient-to-b from-white via-white to-mint/40 min-h-screen">
       <section className="max-w-6xl mx-auto px-5">
         <div className="text-center max-w-3xl mx-auto">
-          <span className="inline-block text-xs md:text-sm font-extrabold tracking-[.18em] px-5 py-1.5 rounded-full bg-green-100 text-g9 border border-g6/30">
-            {t("PROFIL PERUSAHAAN")}
-          </span>{" "}
           <h1 className="mt-5 text-4xl md:text-5xl font-extrabold text-[#1d2b6b] tracking-tight leading-tight">{t(title)}</h1>
           <p className="mt-5 text-base md:text-lg text-slate-600">{t(intro)}</p>
         </div>
