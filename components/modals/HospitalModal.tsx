@@ -1,6 +1,8 @@
 "use client";
 
+import Image from "next/image";
 import { useLang } from "@/lib/i18n";
+import { KpiDashboard, LaptopDashboard, PatientRecordDiagram } from "./HospitalVisuals";
 import Icon from "@/components/Icon";
 import Modal from "@/components/Modal";
 import { useModal } from "@/components/ModalProvider";
@@ -24,30 +26,41 @@ export default function HospitalModal() {
         >
           <Icon name="x" className="w-5 h-5" />
         </button>
-        <div className="grid lg:grid-cols-[0.95fr_1.45fr] gap-8 items-start">
+        <div className="grid lg:grid-cols-[0.8fr_1.6fr] gap-8 items-start">
           <div>
             <span className="inline-flex items-center gap-2 text-sm md:text-base font-extrabold tracking-wide px-5 py-1.5 rounded-full bg-green-100 text-[#0b4a26]">
               <Icon name="hospital" className="w-5 h-5" />
               {t("PLATFORM RUMAH SAKIT")}
             </span>
-            <h2 className="mt-4 text-3xl md:text-[2.4rem] font-extrabold leading-[1.12] tracking-[-0.02em]">
+            <h2 className="mt-4 text-3xl md:text-[2.4rem] lg:text-[2rem] font-extrabold leading-[1.12] tracking-[-0.02em]">
               <span className="text-navy">{t("Visibilitas eksekutif atas")}</span>
               <br />
               <span className="text-[#16a316]">{t("operasional rumah sakit")}</span>
               <br />
               <span className="text-navy">{t("dan kinerjanya.")}</span>
             </h2>
-            <p className="mt-4 text-[15px] text-slate-700">
+            <p className="mt-4 text-[15px] lg:text-[13.5px] lg:leading-relaxed text-slate-700">
               {t(
                 "KPI real-time, data terpadu, dan insight strategis yang memungkinkan eksekutif memantau operasional harian, memperkuat layanan klinis, dan mendorong perbaikan berkelanjutan. Platform ini menghimpun informasi utama dari unit klinis, administrasi, keuangan, dan operasional seperti BOR, pendapatan, kamar operasi, dan layanan pasien menjadi ringkasan yang jelas, terstruktur, dan siap untuk pengambilan keputusan.",
               )}
             </p>
-            <p className="mt-3 text-[15px] text-slate-700">
+            <p className="mt-3 text-[15px] lg:text-[13.5px] lg:leading-relaxed text-slate-700">
               {t(
                 "Dirancang untuk mendukung manajemen rumah sakit yang strategis dan berbasis data, platform ini membantu tim eksekutif dan pimpinan rumah sakit menilai kinerja dengan cepat, mengidentifikasi masalah, dan menetapkan prioritas yang tepat demi kualitas layanan yang lebih tinggi, efisiensi operasional, dan pertumbuhan berkelanjutan.",
               )}
             </p>
-            <div className="mt-5 grid grid-cols-4 gap-2">
+          </div>
+          <div>
+            <div
+              className="rounded-2xl overflow-hidden shadow-lg border border-slate-200"
+              role="img"
+              aria-label={t(
+                "Dashboard KPI Departemen Rumah Sakit: kunjungan rawat inap, BOR, status operasional, kepatuhan layanan, dan indikator lainnya",
+              )}
+            >
+              <KpiDashboard />
+            </div>
+            <div className="mt-5 grid grid-cols-2 sm:grid-cols-4 gap-3">
               <div className="rounded-xl border border-slate-200 bg-white shadow-sm p-2 text-center">
                 <Icon name="boxes" className="w-7 h-7 mx-auto text-[#16a316]" />
                 <span className="block mt-1 text-[11px] font-bold leading-tight text-navy">{t("Manajemen Sumber Daya")}</span>
@@ -65,25 +78,6 @@ export default function HospitalModal() {
                 <span className="block mt-1 text-[11px] font-bold leading-tight text-navy">{t("Informasi Terintegrasi")}</span>
               </div>
             </div>
-          </div>
-          <div
-            className="rounded-2xl overflow-hidden shadow-lg border border-slate-200"
-            role="img"
-            aria-label={t(
-              "Dashboard KPI Departemen Rumah Sakit: kunjungan rawat inap, BOR, status operasional, kepatuhan layanan, dan indikator lainnya",
-            )}
-          >
-            <span
-              aria-hidden="true"
-              className="block w-full"
-              style={{
-                aspectRatio: "711/375",
-                background: "url('/assets/pop-hospital.webp') no-repeat",
-                backgroundSize: "305.49% auto",
-                backgroundPosition: "24.16% 5.73%",
-                mixBlendMode: "multiply",
-              }}
-            />
           </div>
         </div>
         <div className="mt-6 grid md:grid-cols-3 gap-4">
@@ -135,17 +129,7 @@ export default function HospitalModal() {
               "Rekam Pasien Terpadu: status pasien, riwayat medis, rencana perawatan, alergi, pemeriksaan, obat-obatan, billing, dan rujukan",
             )}
           >
-            <span
-              aria-hidden="true"
-              className="block w-full"
-              style={{
-                aspectRatio: "570/198",
-                background: "url('/assets/pop-hospital.webp') no-repeat",
-                backgroundSize: "381.05% auto",
-                backgroundPosition: "1.69% 93.92%",
-                mixBlendMode: "multiply",
-              }}
-            />
+            <PatientRecordDiagram />
           </div>
           <div className="space-y-2.5">
             <div className="rounded-xl border border-slate-200 bg-white px-4 py-2.5 flex items-center gap-4">
@@ -235,17 +219,7 @@ export default function HospitalModal() {
             </div>
           </div>
           <div role="img" aria-label={t("Dashboard IntraHospital di laptop")}>
-            <span
-              aria-hidden="true"
-              className="block w-full"
-              style={{
-                aspectRatio: "620/255",
-                background: "url('/assets/pop-hospital.webp') no-repeat",
-                backgroundSize: "350.32% auto",
-                backgroundPosition: "100.00% 2.35%",
-                mixBlendMode: "multiply",
-              }}
-            />
+            <LaptopDashboard />
           </div>
         </div>
         <div className="mt-6 grid grid-cols-2 lg:grid-cols-4 gap-4">
@@ -283,16 +257,14 @@ export default function HospitalModal() {
             <div className="text-center">
               <b className="block text-2xl font-extrabold">{t("Cocok untuk")}</b>
               <div className="mt-2 w-28 mx-auto rounded-lg overflow-hidden">
-                <span
+                <Image
+                  src="/assets/hospital/gedung.webp"
+                  alt=""
                   aria-hidden="true"
-                  className="block w-full"
-                  style={{
-                    aspectRatio: "120/72",
-                    background: "url('/assets/pop-hospital.webp') no-repeat",
-                    backgroundSize: "1810.00% auto",
-                    backgroundPosition: "56.04% 56.75%",
-                    mixBlendMode: "multiply",
-                  }}
+                  width={240}
+                  height={144}
+                  sizes="112px"
+                  className="block w-full h-auto mix-blend-multiply"
                 />
               </div>
             </div>
