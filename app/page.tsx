@@ -10,6 +10,7 @@ import PlatformDigital from "@/components/sections/PlatformDigital";
 import PortofolioProduk from "@/components/sections/PortofolioProduk";
 import PengalamanPasien from "@/components/sections/PengalamanPasien";
 import InteraksiDigital from "@/components/sections/InteraksiDigital";
+import TentangIntramedika from "@/components/sections/TentangIntramedika";
 import MengapaIntramedika from "@/components/sections/MengapaIntramedika";
 import Faq from "@/components/sections/Faq";
 
@@ -28,6 +29,7 @@ export default function HomePage() {
       <PortofolioProduk />
       <PengalamanPasien />
       <InteraksiDigital />
+      <TentangIntramedika />
       <MengapaIntramedika />
       <Faq />
     </main>

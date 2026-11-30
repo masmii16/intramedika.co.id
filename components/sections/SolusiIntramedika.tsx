@@ -40,16 +40,6 @@ export default function SolusiIntramedika() {
               >
                 {t("Minta Demo")} <Icon name="arrow-right" className="w-5 h-5" />
               </a>
-              <a
-                href="#kontak"
-                className="inline-flex items-center px-12 py-4 rounded-full font-bold text-lg text-[#0e8a1e] border-2 border-[#16a316] hover:bg-mint transition"
-                onClick={(e) => {
-                  e.preventDefault();
-                  openContact();
-                }}
-              >
-                {t("Hubungi Tim Penjualan")}
-              </a>
             </div>
           </div>
           <div

@@ -13,8 +13,8 @@ const MENU = [
   { key: "solusi", href: "/#s3", label: "Solusi", sections: ["s3", "s4"] },
   { key: "ekosistem", href: "/#s5", label: "Ekosistem", sections: ["s5"] },
   { key: "ai", href: "/#s6", label: "AI Kesehatan", sections: ["s6"] },
-  { key: "produk", href: "/#s10", label: "Produk", sections: ["s7", "s8", "s9", "s10"] },
-  { key: "tentang", href: "/#s13", label: "Tentang Kami", sections: ["s11", "s12", "s13"] },
+  { key: "produk", href: "/#s10", label: "Produk", sections: ["s7", "s8", "s9", "s10", "s11", "s12"] },
+  { key: "tentang", href: "/#tentang", label: "Tentang Kami", sections: ["tentang", "s13"] },
   { key: "faq", href: "/#faq", label: "F.A.Q", sections: ["faq"] },
 ] as const;
 
@@ -113,17 +113,7 @@ export default function Navbar() {
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
-  const langButton = (code: Lang, label: string) => (
-    <button
-      type="button"
-      className="langbtn"
-      aria-pressed={lang === code}
-      title={lang === code ? "" : t("Ganti bahasa")}
-      onClick={() => setLang(code)}
-    >
-      {label}
-    </button>
-  );
+  const nextLang: Lang = lang === "id" ? "en" : "id";
 
   return (
     <header id="topbar" className={`fixed top-0 inset-x-0 z-40${scrolled ? " scrolled" : ""}`}>
@@ -192,22 +182,32 @@ export default function Navbar() {
           </a>
         </nav>
 
-        <div
+        <button
           id="langsw"
-          role="group"
-          aria-label={t("Bahasa")}
-          className="text-sm lg:text-[clamp(13px,1.1vw,18px)] font-semibold text-navy flex items-center gap-[0.5vw] lg:mr-[0.4vw]"
+          type="button"
+          onClick={() => setLang(nextLang)}
+          aria-label={lang === "id" ? "Switch to English" : "Ganti ke Bahasa Indonesia"}
+          title={lang === "id" ? "Switch to English" : "Ganti ke Bahasa Indonesia"}
+          className="text-sm lg:text-[clamp(13px,1.1vw,18px)] font-extrabold text-navy flex items-center gap-[0.5em] px-3 py-1.5 lg:mr-[0.4vw] rounded-full border border-transparent bg-transparent hover:border-g6 hover:text-g9 transition-colors"
         >
           <span aria-hidden="true" className="inline-block w-6 h-4 lg:w-[1.45vw] lg:h-[0.95vw] rounded-[2px] overflow-hidden shadow-sm">
-            <span className="block h-1/2 bg-red-600" />
-            <span className="block h-1/2 bg-white" />
+            {lang === "id" ? (
+              <>
+                <span className="block h-1/2 bg-red-600" />
+                <span className="block h-1/2 bg-white" />
+              </>
+            ) : (
+              <svg viewBox="0 0 60 30" preserveAspectRatio="none" className="block w-full h-full">
+                <rect width="60" height="30" fill="#012169" />
+                <path d="M0 0L60 30M60 0L0 30" stroke="#fff" strokeWidth="6" />
+                <path d="M0 0L60 30M60 0L0 30" stroke="#C8102E" strokeWidth="2.5" />
+                <path d="M30 0V30M0 15H60" stroke="#fff" strokeWidth="10" />
+                <path d="M30 0V30M0 15H60" stroke="#C8102E" strokeWidth="6" />
+              </svg>
+            )}
           </span>
-          {langButton("id", "ID")}
-          <span aria-hidden="true" className="text-slate-300">
-            |
-          </span>
-          {langButton("en", "EN")}
-        </div>
+          {lang.toUpperCase()}
+        </button>
       </div>
     </header>
   );

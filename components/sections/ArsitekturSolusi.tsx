@@ -96,7 +96,9 @@ export default function ArsitekturSolusi() {
               </span>
             </div>
             <a
-              href="#"
+              href="https://intramedika.com"
+              target="_blank"
+              rel="noopener noreferrer"
               className="mt-8 inline-flex items-center gap-3 px-8 py-3.5 rounded-full text-lg font-bold text-white bg-gradient-to-r from-[#0b5d2e] to-[#16a316] shadow-lg hover:shadow-xl transition"
             >
               {t("Pelajari Solusi AI")} <Icon name="arrow-right" className="w-5 h-5" />
