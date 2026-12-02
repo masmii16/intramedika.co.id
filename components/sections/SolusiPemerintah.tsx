@@ -80,20 +80,18 @@ export default function SolusiPemerintah() {
                 <span>{t("Integrasi Posyandu AI untuk kader kesehatan")}</span>
               </li>
             </ul>
-            <div className="mt-auto pt-6" role="img" aria-label={t("Gedung Puskesmas")}>
-              <span
-                aria-hidden="true"
-                className="block w-full rounded-b-xl"
-                style={{
-                  aspectRatio: "466/158",
-                  background: "url('/assets/government.webp') no-repeat",
-                  backgroundSize: "358.80% auto",
-                  backgroundPosition: "4.64% 84.55%",
-                  mixBlendMode: "multiply",
-                }}
+            <div className="mt-6 lg:flex-1 lg:relative lg:min-h-[200px]">
+              {/* eslint-disable-next-line @next/next/no-img-element -- static export tanpa optimasi gambar */}
+              <img
+                src="/assets/puskesmas-gedung-v2.webp"
+                alt={t("Gedung Puskesmas")}
+                width={1200}
+                height={900}
+                loading="lazy"
+                className="block w-full h-auto rounded-xl shadow-sm lg:absolute lg:inset-0 lg:h-full lg:object-cover lg:object-center"
               />
             </div>
-            <div className="mt-3 text-right">
+            <div className="mt-auto pt-3 text-right">
               <button
                 type="button"
                 onClick={() => openModal("m-puskesmas")}
@@ -122,17 +120,15 @@ export default function SolusiPemerintah() {
                   {t("Posyandu AI — Kader Digital")}
                 </h3>
               </div>
-              <div className="mt-3 max-w-[440px] ml-auto" role="img" aria-label={t("Gedung Posyandu")}>
-                <span
-                  aria-hidden="true"
-                  className="block w-full"
-                  style={{
-                    aspectRatio: "422/128",
-                    background: "url('/assets/government.webp') no-repeat",
-                    backgroundSize: "396.21% auto",
-                    backgroundPosition: "52.80% 48.46%",
-                    mixBlendMode: "multiply",
-                  }}
+              <div className="mt-4 max-w-[440px] mx-auto">
+                {/* eslint-disable-next-line @next/next/no-img-element -- static export tanpa optimasi gambar */}
+                <img
+                  src="/assets/posyandu-gedung.webp"
+                  alt={t("Gedung Posyandu")}
+                  width={1200}
+                  height={675}
+                  loading="lazy"
+                  className="block w-full h-auto rounded-xl shadow-sm"
                 />
               </div>
             </div>

@@ -3,7 +3,6 @@
 import Link from "next/link";
 import Icon from "@/components/Icon";
 import { useLang } from "@/lib/i18n";
-import { TEAM_PAGES } from "@/components/Team";
 
 const VALUES = [
   { icon: "heart", label: "Berpusat pada pasien" },
@@ -89,7 +88,7 @@ export default function TentangIntramedika() {
             ))}
           </ul>
           <Link
-            href={TEAM_PAGES[0].href}
+            href="#beranda"
             className="mt-8 inline-flex items-center gap-3 px-8 py-4 rounded-full bg-g9 hover:bg-dk text-white font-bold shadow-[0_10px_24px_rgba(11,93,46,0.3)] transition-colors"
           >
             {t("Kenali Intramedika")}
