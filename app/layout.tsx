@@ -6,6 +6,7 @@ import { ModalProvider } from "@/components/ModalProvider";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import Modals from "@/components/modals";
+import { SITE_URL } from "@/lib/site";
 
 const jakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
@@ -14,10 +15,43 @@ const jakarta = Plus_Jakarta_Sans({
   display: "swap",
 });
 
+const DESCRIPTION =
+  "Intramedika menghadirkan platform ekosistem digital kesehatan terintegrasi — SIMRS rumah sakit, sistem Puskesmas, klinik, dan Posyandu AI — terhubung dengan SATUSEHAT dan BPJS Kesehatan.";
+
 export const metadata: Metadata = {
-  title: "INTRAMEDIKA",
-  description:
-    "Platform ekosistem digital kesehatan terintegrasi — menghubungkan rumah sakit, klinik, Puskesmas, Posyandu, dokter, dan pasien melalui satu platform cerdas.",
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: "Intramedika – Platform Digital Kesehatan Terintegrasi",
+    template: "%s | Intramedika",
+  },
+  description: DESCRIPTION,
+  applicationName: "Intramedika",
+  keywords: [
+    "Intramedika",
+    "SIMRS",
+    "sistem informasi rumah sakit",
+    "sistem informasi Puskesmas",
+    "aplikasi klinik",
+    "rekam medis elektronik",
+    "SATUSEHAT",
+    "BPJS Kesehatan",
+    "Posyandu AI",
+    "transformasi digital kesehatan",
+  ],
+  alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    locale: "id_ID",
+    url: "/",
+    siteName: "Intramedika",
+    title: "Intramedika – Platform Digital Kesehatan Terintegrasi",
+    description: DESCRIPTION,
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Intramedika – Platform Digital Kesehatan Terintegrasi",
+    description: DESCRIPTION,
+  },
 };
 
 export const viewport: Viewport = {
