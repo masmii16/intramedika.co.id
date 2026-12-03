@@ -48,7 +48,23 @@ export default function PlatformDigital() {
           </div>
           <div className="grid md:grid-cols-2 gap-5">
             <div className="card overflow-hidden flex flex-col">
-              <div className="relative h-28 bg-gradient-to-r from-mint via-mint/60 to-white flex items-center">
+              <div
+                className="relative h-28 flex items-center bg-[#e3f6ea]"
+                style={{
+                  backgroundImage: "url('/assets/platform-rs-bg.webp')",
+                  backgroundSize: "cover",
+                  backgroundPosition: "right center",
+                  backgroundRepeat: "no-repeat",
+                }}
+              >
+                <div
+                  aria-hidden="true"
+                  className="absolute inset-0 sm:hidden"
+                  style={{
+                    background:
+                      "linear-gradient(to right, rgba(232,248,238,.92) 0%, rgba(232,248,238,.75) 55%, rgba(232,248,238,0) 85%)",
+                  }}
+                />
                 <div className="relative z-10 flex items-center gap-3 pl-5 pr-3 shrink-0">
                   <div className="w-12 h-12 rounded-xl bg-white shadow grid place-items-center text-g6 shrink-0">
                     <Icon name="hospital" className="w-7 h-7" />
@@ -58,25 +74,6 @@ export default function PlatformDigital() {
                     <br />
                     {t("Rumah Sakit", "s9")}
                   </h3>
-                </div>
-                <div
-                  className="relative self-stretch ml-auto flex-1 min-w-0 max-w-[155px] overflow-hidden hidden sm:block"
-                  style={{
-                    WebkitMaskImage: "linear-gradient(to right,transparent,#000 22%)",
-                    maskImage: "linear-gradient(to right,transparent,#000 22%)",
-                  }}
-                >
-                  <div
-                    className="absolute right-0 top-0 h-full"
-                    style={{
-                      aspectRatio: "213/154",
-                      background: "url('/assets/platform-digital.webp') no-repeat",
-                      backgroundSize: "832.86% auto",
-                      backgroundPosition: "53.81% 6.28%",
-                    }}
-                    role="img"
-                    aria-label=""
-                  />
                 </div>
               </div>
               <ul className="px-5 pt-4 space-y-2 text-sm text-slate-700 flex-1">
@@ -198,7 +195,23 @@ export default function PlatformDigital() {
               </div>
             </div>
             <div className="card overflow-hidden flex flex-col">
-              <div className="relative h-28 bg-gradient-to-r from-mint via-mint/60 to-white flex items-center">
+              <div
+                className="relative h-28 flex items-center bg-[#ddf3eb]"
+                style={{
+                  backgroundImage: "url('/assets/platform-intradoc-bg.webp')",
+                  backgroundSize: "auto 100%",
+                  backgroundPosition: "right center",
+                  backgroundRepeat: "no-repeat",
+                }}
+              >
+                <div
+                  aria-hidden="true"
+                  className="absolute inset-0 sm:hidden"
+                  style={{
+                    background:
+                      "linear-gradient(to right, rgba(232,248,238,.92) 0%, rgba(232,248,238,.75) 55%, rgba(232,248,238,0) 85%)",
+                  }}
+                />
                 <div className="relative z-10 flex items-center gap-3 pl-5 pr-3 shrink-0">
                   <div className="w-12 h-12 rounded-xl bg-white shadow grid place-items-center text-g6 shrink-0">
                     <Icon name="briefcase-medical" className="w-7 h-7" />
@@ -208,16 +221,6 @@ export default function PlatformDigital() {
                     <span className="block text-base">{t("Aplikasi Pasien & Dokter")}</span>
                   </h3>
                 </div>
-                <div
-                  className="self-stretch ml-auto flex-1 min-w-0 max-w-[180px] hidden sm:block"
-                  style={{
-                    background: "url('/assets/intradoc-card.webp') center/cover no-repeat",
-                    WebkitMaskImage: "linear-gradient(to right,transparent,#000 14%)",
-                    maskImage: "linear-gradient(to right,transparent,#000 14%)",
-                  }}
-                  role="img"
-                  aria-label=""
-                />
               </div>
               <ul className="px-5 pt-4 space-y-2 text-sm text-slate-700 flex-1">
                 <li className="flex gap-2.5">
