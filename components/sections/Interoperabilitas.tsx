@@ -78,7 +78,7 @@ export default function Interoperabilitas() {
                   }}
                 />
               </span>
-              <b className="flex-1 text-center pr-[6%] text-[1.85cqw] leading-[1.1] font-extrabold text-navy">{t("Pencatatan")}</b>
+              <b className="flex-1 text-center pr-[6%] text-[1.4cqw] leading-[1.15] font-extrabold text-navy">{t("Pencatatan Rekam Medis Elektronik (RME)")}</b>
             </div>
             <div
               className="absolute bg-white rounded-full flex items-center shadow-[0_4px_14px_rgba(0,0,0,.25)]"
@@ -240,7 +240,7 @@ export default function Interoperabilitas() {
                   backgroundPosition: "16.11% 47.76%",
                 }}
               />
-              <b className="text-sm font-extrabold text-navy leading-tight">{t("Pencatatan")}</b>
+              <b className="text-xs font-extrabold text-navy leading-tight">{t("Pencatatan Rekam Medis Elektronik (RME)")}</b>
             </div>
             <div className="bg-white rounded-full flex items-center gap-2 px-3 py-2.5">
               <span

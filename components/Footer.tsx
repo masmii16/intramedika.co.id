@@ -42,22 +42,16 @@ export default function Footer() {
             <Link
               href="/"
               aria-label="INTRAMEDIKA"
-              className="relative inline-block font-black italic text-3xl leading-none tracking-tight text-white pr-1"
+              className="inline-block"
             >
-              INTRAMEDIKA
-              <span className="absolute -top-[0.75em] left-[77%] w-[0.62em] h-[0.62em] rounded-[3px] rotate-12 bg-red-600 grid place-items-center not-italic">
-                <svg
-                  viewBox="0 0 24 24"
-                  className="w-[75%] h-[75%]"
-                  fill="none"
-                  stroke="#fff"
-                  strokeWidth="3"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                >
-                  <path d="M3 12h4l3-7 4 14 3-7h4" />
-                </svg>
-              </span>
+              {/* eslint-disable-next-line @next/next/no-img-element -- logo statis, static export tanpa optimasi gambar */}
+              <img
+                src="/assets/logo-intramedika-white.png"
+                alt="Intramedika"
+                width={220}
+                height={36}
+                className="w-[220px] h-auto"
+              />
             </Link>{" "}
             <p className="mt-3 text-lg font-bold italic text-[#6ef2b7]">{t('"Innovating Health."')}</p>
             <p className="mt-3 text-[15px] leading-relaxed max-w-sm">

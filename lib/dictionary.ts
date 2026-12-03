@@ -18,8 +18,8 @@ export const EN: Record<string, string> = {
   "beranda|Masa Depan": "Indonesia's",
   "beranda|Kesehatan": "Healthcare",
   "beranda|Indonesia": "Future",
-  "Platform ekosistem digital kesehatan terintegrasi — menghubungkan rumah sakit, klinik, puskesmas, posyandu, dokter, dan pasien melalui satu platform cerdas. Lokal dalam desain, global dalam standar.":
-    "An integrated digital health ecosystem platform — connecting hospitals, clinics, Puskesmas, Posyandu, doctors, and patients through one intelligent platform. Local by design, global by standard.",
+  "Platform ekosistem digital kesehatan terintegrasi — menghubungkan rumah sakit, klinik, puskesmas, posyandu, dokter, dan pasien melalui satu platform cerdas. Desain lokal, Karya Anak Bangsa, Standard Global, Memenuhi Regulasi Lokal.":
+    "An integrated digital health ecosystem platform — connecting hospitals, clinics, Puskesmas, Posyandu, doctors, and patients through one intelligent platform. Local design, built by Indonesians, global standards, compliant with local regulations.",
   "Jadwalkan Demo": "Schedule a Demo",
   "Jadwalkan Demo →": "Schedule a Demo →",
   "Terintegrasi Penuh": "Fully Integrated",
@@ -88,7 +88,7 @@ export const EN: Record<string, string> = {
     "INTRAMEDIKA develops an orchestration layer that unifies diverse healthcare systems, ensuring secure, standardized, ready-to-use data flows across the entire care ecosystem.",
   Telemedisin: "Telemedicine",
   "AI & Analitik": "AI & Analytics",
-  Pencatatan: "Documentation",
+  "Pencatatan Rekam Medis Elektronik (RME)": "Electronic Medical Record (EMR) Documentation",
   "Perangkat Wearable": "Wearables",
   Laboratorium: "Laboratory",
   "Data Klinis": "Clinical Data",
