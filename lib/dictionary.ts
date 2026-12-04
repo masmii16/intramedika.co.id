@@ -18,7 +18,7 @@ export const EN: Record<string, string> = {
   "beranda|Masa Depan": "Indonesia's",
   "beranda|Kesehatan": "Healthcare",
   "beranda|Indonesia": "Future",
-  "Platform ekosistem digital kesehatan terintegrasi — menghubungkan rumah sakit, klinik, puskesmas, posyandu, dokter, dan pasien melalui satu platform cerdas. Desain lokal, Karya Anak Bangsa, Standard Global, Memenuhi Regulasi Lokal.":
+  "Platform ekosistem digital kesehatan terintegrasi — menghubungkan rumah sakit, klinik, puskesmas, posyandu, dokter, dan pasien melalui satu platform cerdas. Desain lokal, karya anak bangsa, standard global, memenuhi regulasi lokal.":
     "An integrated digital health ecosystem platform — connecting hospitals, clinics, Puskesmas, Posyandu, doctors, and patients through one intelligent platform. Local design, built by Indonesians, global standards, compliant with local regulations.",
   "Jadwalkan Demo": "Schedule a Demo",
   "Jadwalkan Demo →": "Schedule a Demo →",

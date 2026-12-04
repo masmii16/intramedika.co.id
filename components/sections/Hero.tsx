@@ -32,9 +32,9 @@ export default function Hero() {
           <br />
           {t("Indonesia", "beranda")}
         </h1>
-        <p className="mt-5 lg:mt-[1.55vw] max-w-xl lg:max-w-[41vw] text-lg lg:text-[1.36vw] lg:leading-[2.07vw] font-bold text-[#163a26]">
+        <p className="mt-5 lg:mt-[1.55vw] max-w-xl lg:max-w-[41vw] text-lg lg:text-[1.36vw] lg:leading-[2.07vw] text-[#163a26]">
           {t(
-            "Platform ekosistem digital kesehatan terintegrasi — menghubungkan rumah sakit, klinik, puskesmas, posyandu, dokter, dan pasien melalui satu platform cerdas. Desain lokal, Karya Anak Bangsa, Standard Global, Memenuhi Regulasi Lokal.",
+            "Platform ekosistem digital kesehatan terintegrasi — menghubungkan rumah sakit, klinik, puskesmas, posyandu, dokter, dan pasien melalui satu platform cerdas. Desain lokal, karya anak bangsa, standard global, memenuhi regulasi lokal.",
           )}
         </p>{" "}
         <a
